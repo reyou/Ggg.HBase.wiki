@@ -19,7 +19,9 @@ Data stored in HBase is located by its “**rowkey**.” This is like a **primar
 
 ![](https://mapr.com/blog/hbase-and-mapr-db-designed-distribution-scale-and-speed/assets/blogimages/HBase-data-model.png)
 
+**Logically**, cells are stored in a table format, but **physically**, rows are stored as linear sets of cells containing all the key value information inside them.
 
+![](https://mapr.com/blog/hbase-and-mapr-db-designed-distribution-scale-and-speed/assets/blogimages/Logical-vs-physical-storage.png)
 
 
 
