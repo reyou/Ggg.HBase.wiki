@@ -15,6 +15,11 @@ HBase is also considered a distributed database. Grouping the data by key is cen
 
 ![](https://mapr.com/blog/hbase-and-mapr-db-designed-distribution-scale-and-speed/assets/blogimages/HBase-distributed-database.png)
 
+Data stored in HBase is located by its “**rowkey**.” This is like a **primary key from a relational database**. Records in HBase are stored in sorted order, according to rowkey. This is a **fundamental tenet (principle)** of HBase and is also a critical semantic used in HBase schema design.
+
+![](https://mapr.com/blog/hbase-and-mapr-db-designed-distribution-scale-and-speed/assets/blogimages/HBase-data-model.png)
+
+
 
 
 
